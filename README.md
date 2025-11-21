@@ -87,9 +87,9 @@ Form1 зависи от интерфейс, не от конкретна реа�
 
 Обяснявам ООП и SOLID
 
-Файлът с видеото се намира вътре в проекта:
+Файлът с видеото се намира на:
 
-/video/StudentManagerDemo.mp4
+https://drive.google.com/file/d/1f2XB7tfhOU70tSozrTglGKIKY818dtJt/view?usp=sharing
 
 🚀 Стартиране на проекта
 
